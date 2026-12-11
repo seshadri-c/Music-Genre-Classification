@@ -57,7 +57,6 @@ Source/Part5.ipynb   LSTM with eight optimizers, confusion matrices
 Source/Part6.ipynb   PCA + dense network
 Source/Part7.ipynb   VGG16 transfer learning on spectrograms
 Source/Part8.ipynb   traditional ML classifiers
-Part*.ipynb          identical copies of the notebooks in Source/
 docs/                figures used in this README (from the report)
 ```
 
